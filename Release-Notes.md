@@ -19,6 +19,10 @@
 
 *   Added Corewarden's Hearthstone
 
+#### Minimap Button Collector
+
+*   Enhanced OneWoW row icons match Home / Manage Features (including Mail); Core still uses the brand mark
+
 ### Mail
 
 #### Settings
@@ -28,6 +32,7 @@
 #### Fixes
 
 *   Shipments no longer try to mail the character you are on (Character targets and Role members); Blizzard rejects self-mail
+*   Title bar no longer shows a second mail icon next to the window title (brand mark only, like other OneWoW windows)
 
 ### Catalog
 
