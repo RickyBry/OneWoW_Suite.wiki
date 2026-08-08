@@ -20,6 +20,10 @@
 
 ### QoL
 
+#### Settings
+
+*   Toast Alerts, Tooltips, and Overlays use an Enabled/Disabled control in the detail header (same style as Features On/Off); the old Status line and repeating name on the bottom bar are gone on Features, Toggles, Toast, Tooltips, and Overlays
+
 #### Features
 
 *   Module On/Off sits in the detail header; Details is a text link under Category when a module has author/contact/link info
@@ -37,6 +41,15 @@
 #### Minimap Button Collector
 
 *   Enhanced OneWoW row icons match Home / Manage Features (including Mail); Core still uses the brand mark
+*   Close Behavior, Grow Direction, and each icon’s Collector / Map / Hide choice are dropdowns; Enabled / Disabled still shows whether that addon is loaded
+
+#### Map Mini Tools
+
+*   Click Actions bindings (Right / Middle / Button 4 / Button 5) are dropdowns instead of a row of radio-checkboxes
+
+#### FrameMover
+
+*   Per-frame Reset next to the scale percent is a text link instead of a chunky button (Reset All Positions / Scales stay buttons)
 
 ### Mail
 
