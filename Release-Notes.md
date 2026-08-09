@@ -8,6 +8,10 @@
 
 *   Summary “needs attention” no longer counts features you turned off on purpose (soft or hard); it lists real issues (version mismatch, load failures, missing data packs) and lets you dismiss non-critical ones
 
+#### Slash commands
+
+*   Deprecated suite slash aliases are removed — use the `/1w…` commands on Home (addon cards and Command Options). QoL module shortcuts like `/bagbar` and `/copytext` are unchanged
+
 #### Search
 
 *   `#geartoken` finds Use: loot-spec gear tokens (e.g. Baleful); distinct from `#contexttoken` (season/reagent context tokens)
