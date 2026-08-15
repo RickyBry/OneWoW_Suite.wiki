@@ -13,6 +13,7 @@
 #### Icon Browser
 
 *   Icon pickers for macros, bank tabs, guild bank tabs, equipment sets, and transmog outfits now have search and category filters.
+*   Icon pickers no longer error on login when Icon Browser is enabled.
 
 #### Portals
 
