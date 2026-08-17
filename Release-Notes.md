@@ -73,6 +73,8 @@
 ### Trackers
 
 *   The bundled Midnight weekly tracker now follows Season 2 Mistcrests.
+*   Currency, item, level, item-level, reputation, and renown steps show the real target (for example 659/1000) and complete against that target, not 1.
+*   Holiday and event-gated steps stay visible until the in-game calendar has loaded, instead of hiding when the calendar is still empty.
 
 ***
 
@@ -98,11 +100,19 @@
 
 ***
 
+### DevTool
+
+#### Errors
+
+*   DEVMODE shows a floating error list when there are Lua errors, including leftover ones. Left-click a row for details; right-click opens the Errors tab. New rows can flash (on by default). Clear errors to hide it. `/1wdt devmode` toggles it.
+
+***
+
 *No user-facing changes this release for Notes.*
 
 ***
 
-*   **Last Updated**: Aug 16, 2026
+*   **Last Updated**: Aug 17, 2026
 
 ## R6.2608.1105
 
