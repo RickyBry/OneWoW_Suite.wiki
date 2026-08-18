@@ -11,13 +11,21 @@
 
 ***
 
+### Catalog
+
+#### Journal
+
+*   Instance cards get a map pin next to the favorite star. Click it to open the world map and drop a waypoint at the entrance (hidden when the client has no door location).
+
+***
+
 ### DevTool
 
 *   The Sounds tab lists game audio again.
 
 ***
 
-*No user-facing changes this release for Home, QoL, Catalog, Bags, AltTracker, Mail, Shopping List, Notes, or Direct Deposit.*
+*No user-facing changes this release for Home, QoL, Bags, AltTracker, Mail, Shopping List, Notes, or Direct Deposit.*
 
 ***
 
