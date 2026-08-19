@@ -4,6 +4,8 @@
 
 ### Trackers
 
+*   Pin a list from the pin icon next to its title.
+*   Farm value lists put Delete next to Duplicate, with no gap for unused Reset or Add Section.
 *   Tracker list cards put the name and type up top, with progress along the bottom, so long titles no longer overlap.
 *   Repeating lists reset after a custom number of hours you set when creating or editing the list.
 *   Tracker categories are topic folders: singular names, no Dailies or Weeklies, and mounts, pets, toys, and transmog sit under Collection.
@@ -25,11 +27,19 @@
 
 ***
 
-*No user-facing changes this release for Home, QoL, Bags, AltTracker, Mail, Shopping List, Notes, or Direct Deposit.*
+### AltTracker
+
+#### Auctions
+
+*   Search sits on its own row and stretches across the bar so alt, realm, and filter buttons no longer hang off the window.
 
 ***
 
-*   **Last Updated**: Aug 18, 2026
+*No user-facing changes this release for Home, QoL, Bags, Mail, Shopping List, Notes, or Direct Deposit.*
+
+***
+
+*   **Last Updated**: Aug 19, 2026
 
 ## R6.2608.1804
 
