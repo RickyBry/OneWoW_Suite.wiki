@@ -25,6 +25,7 @@
 #### Quests
 
 *   Midnight search now includes 12.1 Coiled Isle / Ula'tek quests (about 400 new entries). Older Midnight pins and text were kept.
+*   About 100 more Midnight quests now have giver pins, and more of them show quest text.
 
 #### Journal
 
