@@ -55,7 +55,7 @@
 
 #### Lists
 
-*   The card you have selected shows a blue bar on the left, so it stays obvious next to type colors.
+*   The row you have selected shows a blue bar on the left, so it stays obvious next to type colors and in the Tradeskills list.
 
 #### Journal
 
