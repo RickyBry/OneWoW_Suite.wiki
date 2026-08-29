@@ -34,6 +34,8 @@
 #### Zone notes
 
 *   Pinned zone windows have a minimize button on the title bar. The window shrinks to the name only, and it stays that way the next time you enter the zone. Double-click or Shift-click the title bar does the same.
+*   Hover checkboxes are both "show" now: Show Pins and Show Zone Notes. Checked means that pane is visible. Uncheck Show Zone Notes to keep only the pin list.
+*   Hide Scrollbar on that hover bar hides the pin list bar. The list still scrolls with the mouse wheel.
 
 #### OneWay Pins
 
