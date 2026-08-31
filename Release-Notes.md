@@ -87,9 +87,9 @@
 
 #### Locations
 
-*   Vendors lists 93 more shops, and 358 extra map pins on shops Catalog already had.
+*   Vendors lists 95 more shops, and 358 extra map pins on shops Catalog already had.
 *   212 more quests have a start pin.
-*   Journal extras now include map coordinates on 5956 rows.
+*   Journal extras added 3283 drops the Adventure Guide does not list. 8301 extra rows now have map coordinates.
 
 #### Vendors
 
@@ -118,7 +118,7 @@
 
 ***
 
-*   **Last Updated**: Aug 30, 2026
+*   **Last Updated**: Aug 31, 2026
 
 ## R6.2608.2902
 
