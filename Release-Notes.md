@@ -5,6 +5,7 @@
 ### Home
 
 *   Catalog data stores on Home and in Manage Features are Zone Database, NPC Database, Item Database, Quest Database, Quest Archive Database, and TradeSkill Database.
+*   Home, Manage Features, and first-run cards use OneWoW feature icons instead of borrowed game art. Ringless sits on the card, not a black square.
 
 ***
 
@@ -64,6 +65,10 @@
 
 ### DevTool
 
+#### Errors
+
+*   When DevTools catches a Lua error, the DevTools icon on Home and in the collector row turns red. Click it to open the Errors tab.
+
 #### Textures
 
 *   Double-click a region on a texture sheet to add its name to a collected list. Copy the whole list when you are ready, or Clear it. Double-click the same region again to take that name off the list.
@@ -71,6 +76,10 @@
 ***
 
 ### QoL
+
+#### Minimap Button Collector
+
+*   The enhanced OneWoW row uses the suite feature icons. In collector settings, pick With ring or Ringless. Home and Manage Features follow the same choice. Ringless sits on the panel, not a black square.
 
 #### ESC Menu
 
