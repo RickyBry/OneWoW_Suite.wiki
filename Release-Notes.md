@@ -161,6 +161,7 @@
 #### Tooltips
 
 *   Item Tracker on item tooltips now has two blocks: Where it is (your copies) and Where to get it (quest, vendor, instance, profession). If Catalog or that expansion data is not loaded, Where to get it says Catalog not enabled.
+*   Item Tracker no longer lists hidden or internal quests under Where to get it, and no longer shows quest or achievement IDs on those lines.
 
 #### Toggles
 
