@@ -42,6 +42,7 @@
 
 #### Fixes
 
+*   Quest rewards you learn from a dialog show up as item sources after that. Empty source lines say Catalog data not loaded when Catalog is on but that data is not in memory, not Catalog not enabled.
 *   Opening the NPCs tab inside a dungeon or other instance no longer errors.
 *   Opening a quest or NPC card no longer errors when the creature name is restricted, or on the location pin row.
 *   View loot on an NPC opens that encounter on Zones. It no longer jumps to a city the NPC also visits.
@@ -162,6 +163,7 @@
 
 *   Item Tracker on item tooltips now has two blocks: Where it is (your copies) and Where to get it (quest, vendor, instance, profession). If Catalog or that expansion data is not loaded, Where to get it says Catalog not enabled.
 *   Item Tracker no longer lists hidden or internal quests under Where to get it, and no longer shows quest or achievement IDs on those lines.
+*   Where to get it uses Catalog data already loaded this session. If Catalog is on but that data is not in memory, it says Catalog data not loaded, not Catalog not enabled.
 
 #### Toggles
 
