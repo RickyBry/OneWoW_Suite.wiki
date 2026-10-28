@@ -51,7 +51,7 @@ Download: <https://onewow.net/download/>.
 
 ### Sources
 
-*   [README.md](https://github.com/kellewic/OneWoW_Suite/blob/main/README.md)
-*   [OneWoW\_AltTracker/README.md](https://github.com/kellewic/OneWoW_Suite/blob/main/OneWoW_AltTracker/README.md)
-*   [OneWoW\_Catalog/README.md](https://github.com/kellewic/OneWoW_Suite/blob/main/OneWoW_Catalog/README.md)
-*   [OneWoW\_Bags/README.md](https://github.com/kellewic/OneWoW_Suite/blob/main/OneWoW_Bags/README.md)
+*   [README.md](https://github.com/RickyBry/OneWoW_Suite/blob/main/README.md)
+*   [OneWoW\_AltTracker/README.md](https://github.com/RickyBry/OneWoW_Suite/blob/main/OneWoW_AltTracker/README.md)
+*   [OneWoW\_Catalog/README.md](https://github.com/RickyBry/OneWoW_Suite/blob/main/OneWoW_Catalog/README.md)
+*   [OneWoW\_Bags/README.md](https://github.com/RickyBry/OneWoW_Suite/blob/main/OneWoW_Bags/README.md)

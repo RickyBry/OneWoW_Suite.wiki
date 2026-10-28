@@ -44,6 +44,6 @@ Reusable plans:
 
 ### Sources
 
-*   [OneWoW\_Mail/README.md](https://github.com/kellewic/OneWoW_Suite/blob/main/OneWoW_Mail/README.md) — player overview
-*   [OneWoW\_Mail/Docs/ARCHITECTURE.md](https://github.com/kellewic/OneWoW_Suite/blob/main/OneWoW_Mail/Docs/ARCHITECTURE.md) — engineering reference
-*   [suitecommands.md](https://github.com/kellewic/OneWoW_Suite/blob/main/suitecommands.md)
+*   [OneWoW\_Mail/README.md](https://github.com/RickyBry/OneWoW_Suite/blob/main/OneWoW_Mail/README.md) — player overview
+*   [OneWoW\_Mail/Docs/ARCHITECTURE.md](https://github.com/RickyBry/OneWoW_Suite/blob/main/OneWoW_Mail/Docs/ARCHITECTURE.md) — engineering reference
+*   [suitecommands.md](https://github.com/RickyBry/OneWoW_Suite/blob/main/suitecommands.md)
