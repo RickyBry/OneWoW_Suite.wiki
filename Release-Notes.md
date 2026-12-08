@@ -12,6 +12,18 @@
 
 ***
 
+#### AddOn list
+
+*   OneWoW stays current on live and test clients for Retail, Classic, and Forever, including Titan Reforged.
+
+***
+
+### Mail
+
+*   The AddOn list icon matches the rest of OneWoW.
+
+***
+
 ### DevTool
 
 #### Retail
@@ -45,7 +57,7 @@
 
 ***
 
-*No user-facing changes this release for Direct Deposit, Mail, AltTracker, Trackers, Shopping List, or Bags.*
+*No user-facing changes this release for Direct Deposit, AltTracker, Trackers, Shopping List, or Bags.*
 
 ***
 
