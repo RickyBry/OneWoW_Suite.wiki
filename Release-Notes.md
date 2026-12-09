@@ -17,6 +17,12 @@
 
 ***
 
+#### Retail
+
+*   Bag items such as Disenchant targets or the monthly brew no longer stop working after you visit the Auction House, bank, or mailbox with Blizzard's bags. You no longer need a /reload to use them again.
+
+***
+
 #### Forever
 
 *   OneWoW can now load on WoW Forever. Retail collection packs stay on Retail. Forever has its own collection addon, and it starts empty.
@@ -73,7 +79,7 @@
 
 ***
 
-*   **Last Updated**: Dec 08, 2026
+*   **Last Updated**: Dec 09, 2026
 
 ## R6.2609.1519
 
