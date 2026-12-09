@@ -65,6 +65,9 @@
 *   More square addon buttons on the minimap are gathered, including ones whose name does not say minimap.
 *   Opening the collector flies those buttons out into the columns and direction you picked, and flies them back in when it closes.
 *   Buttons another minimap addon already hid are gathered too, and they stay in the list instead of disappearing.
+*   The collector lists every installed addon, including ones that are turned off, as round icons. OneWoW pieces of the suite stay on the OneWoW row.
+*   Show disabled addons is off until you turn it on. Hover an icon for its version and notes, and right-click to turn it on or off.
+*   Show background can be turned off so only the icons and the search bar remain. The icons fly in and out together.
 
 #### Retail
 
