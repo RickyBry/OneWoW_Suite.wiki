@@ -2,6 +2,27 @@
 
 *   **Status**: Draft
 
+#### OneWoW R7
+
+*   This is a major update.
+*   Every OneWoW window was rewritten.
+*   Each addon runs with Core only. You no longer need the full suite.
+*   The code in every addon was optimized.
+*   Every addon loads on Retail and on WoW Forever.
+*   Many new features landed in this release. The notes below list every change.
+
+#### Home
+
+*   Addon windows, list rows, and bars use the shared rounded OneWoW panels. Square boxes from private chrome are gone.
+*   Hub pages share one margin from the window edge. Summary, Settings, and the split pages start in the same place.
+*   Home's large crest is the one chosen in Theme - Icon. Changing that choice updates Home.
+*   Home addon cards use the feature pictures. The search clear button uses the window clear picture.
+*   What's New lists each installed addon on the left. That addon shows its R7 notes and every change for this release. Updating one addon opens it again, on that addon. Each addon shows its own version.
+*   Home shows each addon's own version. Addons no longer need to match each other, and a different version is not listed under Needs attention.
+*   Each addon card on Home lists that addon's commands. The description, the commands, and the version no longer sit on top of each other.
+*   Close, Settings, Favorite, and the other window pictures show again after the icon folders were reorganized.
+*   Overlay, Home collection, and item-alert icons that still used the old gold-round pictures now use the replacement set.
+
 #### Search
 
 *   Search finds more settings, including Show disabled addons on Minimap Button Collector. Type the option name and change it from the result.
@@ -10,16 +31,7 @@
 *   Click a search result to read its description. Click the toggle, slider, or value on that row to change it. Alt-click still opens that page.
 *   Search finds Display options, tooltip and overlay features, Bags, Mail, Direct Deposit, Notes, Trackers, Shopping List, and more QoL settings, and many of those can be changed from the result.
 *   The floating search bar starts shown at the top center of the screen. Drag it to move it, or right-click the crest to dim or hide it.
-
-#### Home
-
-*   Addon windows, list rows, and bars use the shared rounded OneWoW panels. Square boxes from private chrome are gone.
-*   Hub pages share one margin from the window edge. Summary, Settings, and the split pages start in the same place.
-*   Home's large crest is the one chosen in Theme - Icon. Changing that choice updates Home.
-*   Home addon cards use the feature pictures. The search clear button uses the window clear picture.
-*   What's New lists each installed addon on the left and that addon's notes on the right. Updating one addon opens it again, on that addon. Each addon shows its own version.
-*   Home shows each addon's own version. Addons no longer need to match each other, and a different version is not listed under Needs attention.
-*   Each addon card on Home lists that addon's commands. The description, the commands, and the version no longer sit on top of each other.
+*   Settings results use the replacement gold-round gears picture.
 
 #### Hub menu
 
@@ -68,7 +80,8 @@
 *   Window title bars show the OneWoW icon and name on the left, the page name in the center, and Close on the right. Narrow windows shorten the name to 1W.
 *   The title bar crest is a bit larger. A thin title bar keeps the smaller crest.
 *   Close on those title bars uses an X. The black OneWoW icon uses the crest.
-*   Theme - Icon lists two crests each for Horde, Alliance, Neutral, Silver, and Black. Seasonal shows the Winter Veil crest for now.
+*   Theme - Icon is a dropdown: Neutral, Horde 1 and 2, Alliance 1 and 2, Silver 1 and 2, Black 1 and 2, and Seasonal.
+*   Seasonal lets you pick US, EU, or Asia holidays, turn the in-game calendar on or off, and choose a backup crest from that same dropdown list. Winter Veil can show through December, and Christmas takes December 25.
 *   The search filter button uses the filter picture.
 *   A favorite you turn on uses the filled star, colored with the theme accent. One that is off uses the empty star and stays muted.
 *   Title bars sit at the top of the window, on the main window and on dialogs.
@@ -98,6 +111,10 @@
 *   Open **Special options** to change pin sizes or move an overlay on an item.
 *   Edit overlay icons, gear upgrade indicators, and cursor markers in Icon Designer. Your existing artwork stays in place until you change it.
 *   In Settings, choose a OneWoW crest. In supported Blizzard windows, including macros, use **Icon Designer** to search and filter game icons. Blizzard saves a single icon, not a layered design.
+*   The artwork list includes the organized icon folders, such as Letters, Numbers, and Crests. Crests shows every crest, including the US, EU, Asia, WoW holiday, and other crest pictures. Bags & Items, Map Markers, Quest Icons, and the other matching lists show both the original pictures and the new folder pictures.
+*   All shows every picture, including the game icons. The category menu starts with All, Recently Used, Custom, and OneWoW, then the other lists in name order.
+*   Saved designs that used the old icon folders keep their pictures.
+*   Saved designs that still named the old Media-root gold-round pictures now load the replacement set.
 
 #### Popups
 
@@ -121,6 +138,7 @@
 
 ### QoL
 
+*   QoL was rewritten and optimized. It runs with Core only, on Retail and Forever.
 *   QoL Features lists its modules closer together on the left. Each bubble keeps the name and description, with the same gap as the other QoL lists.
 *   Gem Helper, the minimap button collection prompt, and instance statistics use the standard title bar and Close button. The AFK screen uses the same header and keeps its usual exit controls.
 *   Open QoL in the minimap menu and the Collector's QoL icon both go to QoL Features. The Portals icon goes straight to Portals.
@@ -136,6 +154,7 @@
 
 ### DevTool
 
+*   Dev Tools was rewritten and optimized. It loads on Retail and Forever, and it can run with OneWoW turned off.
 *   UI Test lists Core screens, popups, and confirmation boxes. Open it with /1wdt test, or the UI Test tab. Confirmation previews only close. Welcome is the real window.
 *   The window uses the same title bar as the main OneWoW window. Tabs sit under that bar, and the resize grip follows the round corner.
 *   DevTool tabs use the same text-width buttons as the hub's favorite pages.
@@ -156,6 +175,7 @@
 
 ### AltTracker
 
+*   AltTracker was rewritten and optimized. It runs with Core only, on Retail and Forever.
 *   On Financials, Income, Expenses, Profit, and Wallet use the same rounded panels and drop shadows as the cards under them. Drop shadows on Display still turns those shadows off.
 *   Click a Financials listing anywhere on the line to expand or collapse its details.
 *   The Bank tab is gone. Open a saved bags, bank, warband, or guild inventory from Bags Explorer, or click a location on Items.
@@ -183,12 +203,18 @@
 
 ### Catalog
 
+*   Catalog was rewritten and optimized. It runs with Core only, on Retail and Forever.
+*   Catalog windows, lists, and settings use the shared OneWoW layout.
+*   Catalog search finds entries on the Catalog window. Hub search also finds Catalog items, NPCs, quests, recipes, and collectibles.
+*   Catalog lists use the shared rows. Item Search and most lists are two lines. Quests are three.
+*   Catalog cards, lists, and journal entries can use Icon Designer artwork.
 *   Quest rows use the strongest status as the icon: completed for your Warband, completed on this character, active on this character, completed on a tracked alt, active on a tracked alt, or not started. A red mark means another status also applies. Hover the icon to see which. The favorite star sits in the middle of the right side.
 
 ***
 
 ### Bags
 
+*   Bags was rewritten and optimized. It runs with Core only, on Retail and Forever.
 *   Warband Bank storage now reads every warband tab. Open the warband bank once so Explorer can show the items on each tab.
 *   Explorer Bag and Tab views keep each slot inside its bag or tab section, and show every stored warband tab plus the reagent bag.
 *   Bags Explorer and Bank Explorer use the same list. Warband Bank and Guild Bank stay at the top, then the current character, then Alts. Open a character to choose Bags, Bank, or that character's guild bank.
@@ -229,6 +255,7 @@
 
 #### All versions
 
+*   Mail was rewritten and optimized. It runs with Core only, on Retail and Forever.
 *   Mail and Shopping List show the same **Shipments**. Create or edit any shipment in either window. Delete warns you that it removes the shipment from both, without removing Farming items or recalling mail.
 *   Choose **Quick Shipment** (crate) to send several items to a tracked alt. Drop in items or enter their IDs and set each quantity. **Until Filled** resumes partial sends. **Until Stopped** repeats on each mailbox visit.
 *   New Quick shipments wait for **Activity** > **Process** at the sender's mailbox. Turn off **Review before sending** to send automatically. Existing Farming orders keep sending automatically.
@@ -246,6 +273,7 @@
 
 ### Shopping List
 
+*   Shopping List was rewritten and optimized. It runs with Core only, on Retail and Forever.
 *   Open Settings from the gear beside Close. If you hide the title bar, the gear moves beside the tabs.
 *   Back from Settings brings your items back into view.
 *   Favorites, counts, and list controls line up on the right. Shopping and Farming use the same selection highlight as other OneWoW lists.
@@ -263,6 +291,7 @@
 
 ### Direct Deposit
 
+*   Direct Deposit was rewritten and optimized. It runs with Core only, on Retail and Forever.
 *   On Gold, choose the account rule or a character override, set the amount to keep, and choose deposit, withdrawal, or both. A preview shows what will happen at the bank and warns you if neither is selected.
 *   Items separates warbound items and reagents, items to keep, and the deposit list. Deposit Items Now only moves listed items.
 
@@ -270,6 +299,7 @@
 
 ### Trackers
 
+*   Trackers was rewritten and optimized. It runs with Core only, on Retail and Forever.
 *   Edit, pin, delete, or favorite a tracker from its row. You can also pin it from the detail toolbar. Choose **Edit** to change its icon.
 *   Each tracker has separate lines for its title, category details, and progress. Deleting a tracker asks for confirmation.
 *   In **New**, templates show full-color icons and grow to fit their descriptions.
@@ -283,6 +313,8 @@
 
 ### Notes
 
+*   Notes was rewritten and optimized. It runs with Core only, on Retail and Forever.
+*   Notes, Players, NPCs, Zones, OneWay Pins, Items, and Collectibles no longer scroll the whole page. The list still scrolls when it has more entries than fit.
 *   All seven Notes tabs line up the control panel, search box, list, and status bars. When the buttons need more room, open **Add** to find them.
 *   Editor panels use your theme. Pin colors still appear on list entries and floating notes.
 *   Search above the OneWay Pins list to filter pins and packs. If only pins inside a pack match, opening the pack shows those pins. **Show Disabled Packs** is on the control panel.
@@ -296,6 +328,7 @@
 *   Double-click or Shift-click the OneWay Pins title bar to minimize or restore the list. It stays docked to the same zone note when you minimize or restore either window.
 *   **Show Zone Notes** on the list now uses the same switch as **Zone Pinned Window** in Settings. It shows or hides all zone windows without changing which notes you pinned.
 *   List icons glow in the note or class color, or match item quality when available. The glow now fits smaller set members in Collectibles. The flag, compass, pin, alert, and star icons show again for NPCs and Zones.
+*   Note flag and compass icons use the replacement gold-round pictures.
 *   A pinned note's collapse and open-out buttons match Close: same size, and they follow the theme instead of staying bright.
 *   Pinned notes, zone notes, the OneWay Pins list, and pinned trackers share the same minimize button, X, and double-click. Minimized, each window shows only the title bar.
 *   Delete on a note uses the trash picture. Pin uses the pin picture, note properties uses the settings picture, and alert uses the alert picture. Create waypoint on an NPC uses the path picture. Reset, add, and delete on a to-do use those pictures. Manage categories uses the manage picture, help uses the help picture, and sort uses the sort picture.
@@ -361,4 +394,4 @@ Released Aug 4, 2026. Home hub cards and What’s New, slash cleanup path, Mail 
 ### Sources
 
 *   [CHANGELOG.md](https://github.com/RickyBry/OneWoW_Suite/blob/main/CHANGELOG.md)
-*   In-game: Home → What’s New (highlights only)
+*   In-game: Home >> What's New (R7 notes and every change for each addon)
