@@ -8,6 +8,7 @@
 *   A disabled feature's placeholder in the hub uses the large neutral crest.
 *   Click an addon that is not installed to copy its CurseForge link. Click one that is installed but off to enable it.
 *   The get-addon popup shows the addon icon, description, status, and copy links.
+*   Enabling a feature that WoW cannot load until reload now asks you to reload the UI and gives a Reload UI button.
 
 #### Manage Features
 
