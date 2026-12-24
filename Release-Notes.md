@@ -2,6 +2,13 @@
 
 *   **Status**: Draft
 
+#### Interface
+
+*   Settings has a BUG REPORT page at the bottom of the left list. Press here to report copies everything needed. The last three reports stay so you can copy one again.
+*   Tooltips no longer error when OneWoW rounds them in neighborhoods and other restricted areas.
+
+***
+
 ### QoL
 
 *   Minimap Addon Collector hides the OneWoW minimap button while it is on, so you only see one 1W icon. Turn Show OneWoW minimap button on in the collector settings if you want both.
