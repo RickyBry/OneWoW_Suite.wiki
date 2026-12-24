@@ -10,6 +10,12 @@
 
 ***
 
+### Mail
+
+*   Clicking a letter in the Inbox opens its details.
+
+***
+
 *   **Last Updated**: Dec 24, 2026
 
 ## R7.2612.2315
